@@ -1,0 +1,17 @@
+repositories:
+    src/main/deploy/choreo:
+        type: git
+        url: git@github.com:C-K-Robotics/FRC8020-Choreo.git
+        version: main
+    src/main/java/org/unicore/lib/util:
+        type: git
+        url: git@github.com:unicore-frc/util.git
+        version: stable
+    src/main/java/org/unicore/lib/swerve:
+        type: git
+        url: git@github.com:unicore-frc/swerve.git
+        version: stable
+    src/main/java/org/unicore/lib/vision:
+        type: git
+        url: git@github.com:unicore-frc/vision.git
+        version: stable

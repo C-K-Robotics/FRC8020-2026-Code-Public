@@ -1,0 +1,5 @@
+repositories:
+    src/main/java/org/ckrobotics/robot/util/external:
+        type: git
+        url: git@github.com:C-K-Robotics/FuelSim.git
+        version: ckr-rebuilt

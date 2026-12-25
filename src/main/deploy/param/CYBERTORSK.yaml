@@ -1,0 +1,72 @@
+macAddresses: ["07-AA-0D-52-5D-03", "00-80-2F-38-91-F0"]
+
+swerveConfig:
+  swerveIOConfig:
+    canBus: "8020Canivore"
+    wheelbaseLengthInches:    20.75
+    wheelTrackWidthInches:    20.75
+    wheelRadiusInches:        1.92  # Old value 1.95
+    maxSpeedMetersPerSecond:  5.0
+
+    driveGearRatio: "MK4n_DRIVE_GEAR_RATIO_L3_PLUS"
+    steerGearRatio: "MK4i_STEER_GEAR_RATIO"
+    couplingGearRatio: 0.0
+
+    driveMotorGains:
+      KP: 0.0
+      KI: 0.0
+      KD: 0.0
+      KV: 0.11464878310546875
+      KS: 0.0
+    steerMotorGains:
+      KP: 100.0
+      KI: 0.0
+      KD: 0.0
+      KV: 0.0
+      KS: 0.0
+
+    driveMotorStatorCurrentLimit: 50.0
+    steerMotorStatorCurrentLimit: 30.0
+    driveMotorSupplyCurrentLimit: 100.0
+    steerMotorSupplyCurrentLimit: 90.0
+
+    pigeon2Config:
+      id: 11
+      gyroMountingAngle: 0.0
+      gyroError: 0.28
+
+    frontLeft:
+      driveMotorId:   41
+      steerMotorId:   31
+      steerEncoderId: 21
+      driveMotorInverted:   true
+      steerMotorInverted:   true
+      steerEncoderInverted: false
+      steerEncoderOffsetRotations: -0.3173828125
+
+    frontRight:
+      driveMotorId:   42
+      steerMotorId:   32
+      steerEncoderId: 22
+      driveMotorInverted:   true
+      steerMotorInverted:   true
+      steerEncoderInverted: false
+      steerEncoderOffsetRotations: -0.34716796875
+
+    backLeft:
+      driveMotorId:   43
+      steerMotorId:   33
+      steerEncoderId: 23
+      driveMotorInverted:   true
+      steerMotorInverted:   true
+      steerEncoderInverted: false
+      steerEncoderOffsetRotations: -0.130615234375
+
+    backRight:
+      driveMotorId:   44
+      steerMotorId:   34
+      steerEncoderId: 24
+      driveMotorInverted:   true
+      steerMotorInverted:   true
+      steerEncoderInverted: false
+      steerEncoderOffsetRotations: 0.143310546875

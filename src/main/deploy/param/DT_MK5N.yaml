@@ -1,0 +1,215 @@
+macAddresses: ["6D-2A-44-ED-5F-35", "00-80-2F-33-D1-09"]
+
+ledConfig:
+  ledIOConfig:
+    candleID: 13
+    canBus: "rio"
+
+visionConfig:
+  useSimulatedCameras: true    # Set to true to enable simulated cameras in simulation mode
+
+  visionIOConfigs:
+    - name: "limelight-shooter"
+      limelightIMUMode: EXTERNAL_ONLY
+      linearStdDevScaleFactor: 1.5
+      resHorizontalPixels: 1280
+      resVerticalPixels: 800
+      horizontalFOVDegrees: 82.0
+      verticalFOVDegrees: 56.2
+      mountingRollDegrees: 0.0
+      mountingYawDegrees: 0.0
+      mountingPitchDegrees: -12.35
+      lengthOffsetMeters: -0.2543 # -0.271964 # experimentally determined, calibrated against hub front apriltags.
+      widthOffsetMeters: -0.13283 # -0.280862 # experimentally determined, calibrated against hub front apriltags..
+      heightOffsetMeters: 0.5161
+      distanceScalarValue: 1.0
+      location: "BACK_RIGHT"
+
+    - name: "limelight-climb"
+      limelightIMUMode: EXTERNAL_ONLY
+      resHorizontalPixels: 1280
+      resVerticalPixels: 800
+      horizontalFOVDegrees: 82.0
+      verticalFOVDegrees: 56.2
+      mountingRollDegrees: 180.0
+      mountingYawDegrees: 90.0
+      mountingPitchDegrees: -15.5
+      lengthOffsetMeters: -0.262
+      widthOffsetMeters: 0.3075
+      heightOffsetMeters: 0.482
+      distanceScalarValue: 1.0
+      location: "BACK_LEFT"
+
+swerveConfig:
+  swerveIOConfig:
+    canBus: "8020Canivore"
+    wheelbaseLengthInches:    19.75
+    wheelTrackWidthInches:    19.75
+    wheelRadiusInches:        1.92
+    maxSpeedMetersPerSecond:  6.06
+
+    driveGearRatio: "MK5n_DRIVE_GEAR_RATIO_R3"
+    steerGearRatio: "MK5n_STEER_GEAR_RATIO"
+    couplingGearRatio: 0.0
+
+    robotMassWithBumpersKg: 52.1631
+    bumperLengthXInches: 31.5
+    bumperWidthYInches: 31.5
+    wheelCOF: 1.2
+
+    driveMotorGains:
+      KP: 0.1
+      KI: 0.0
+      KD: 0.0
+      KV: 0.124
+      KS: 0.0
+    steerMotorGains:
+      KP: 80.0
+      KI: 0.0
+      KD: 0.5
+      KV: 2.49
+      KS: 0.1
+
+    driveMotorStatorCurrentLimit: 72.0
+    steerMotorStatorCurrentLimit: 48.0
+    driveMotorSupplyCurrentLimit: 50.0
+    steerMotorSupplyCurrentLimit: 30.0
+
+    pigeon2Config:
+      id: 11
+      gyroMountingAngle: 0.0
+      gyroError: 0.28
+
+    frontLeft:
+      driveMotorId:   41
+      steerMotorId:   31
+      steerEncoderId: 21
+      driveMotorInverted:   false
+      steerMotorInverted:   false
+      steerEncoderInverted: false
+      steerEncoderOffsetRotations: -0.25732421875
+
+    frontRight:
+      driveMotorId:   42
+      steerMotorId:   32
+      steerEncoderId: 22
+      driveMotorInverted:   false
+      steerMotorInverted:   false
+      steerEncoderInverted: false
+      steerEncoderOffsetRotations: 0.4853515625
+
+    backLeft:
+      driveMotorId:   43
+      steerMotorId:   33
+      steerEncoderId: 23
+      driveMotorInverted:   false
+      steerMotorInverted:   false
+      steerEncoderInverted: false
+      steerEncoderOffsetRotations: 0.1767578125
+
+    backRight:
+      driveMotorId:   44
+      steerMotorId:   34
+      steerEncoderId: 24
+      driveMotorInverted:   false
+      steerMotorInverted:   false
+      steerEncoderInverted: false
+      steerEncoderOffsetRotations: 0.12841796875
+
+intakeConfig:
+  canBus: "rio"
+
+  intakeIOConfig:
+    motorID: 51
+    motorInverted: CounterClockwise_Positive
+    supplyCurrentLimitEnable: true
+    supplyCurrentLimit: 70
+
+  extensionIOConfig:
+    motorID: 52
+    motorInverted: CounterClockwise_Positive
+    motorGains:
+      KP: 25.0
+      KI: 0.0 
+      KD: 1.0
+      KV: 0.0
+      KS: 0.0
+      KG: 0.0
+
+climbConfig:
+  canBus: "rio"
+
+  climbIOConfig:
+    climb:
+      motorID: 61
+      motorInverted: CounterClockwise_Positive
+      motorGains:
+        KP: 50.0
+        KI: 0.0
+        KD: 1.0
+        KV: 0.0
+        KS: 0.0
+        KG: 0.25
+
+shooterConfig:
+  canBus: "rio"
+
+  spindexerIOConfig:
+    motorID: 53
+    motorInverted: Clockwise_Positive
+    motorGains:
+      KP: 0.0
+      KI: 0.0
+      KD: 0.0
+      KV: 0.0
+
+  shooterIOConfig:
+    trigger:
+      motorID: 54
+      motorInverted: CounterClockwise_Positive
+      motorGains:
+        KP: 0.0
+        KI: 0.0
+        KD: 0.0
+        KV: 0.0
+        KS: 0.0
+
+    turret:
+      motorID: 55
+      motorInverted: Clockwise_Positive
+      supplyCurrentLimitEnable: true
+      supplyCurrentLimit: 100
+      motorGains:
+        KP: 40.0
+        KI: 0.0
+        KD: 0.1
+        KV: 7.6
+        KS: 0.19
+
+    pitch:
+      motorID: 56
+      motorInverted: Clockwise_Positive
+      motorGains:
+        KP: 10
+        KI: 0.0
+        KD: 0.0
+        KV: 0.0
+        KS: 0.1
+        KG: 0.37
+
+    shooterUp:
+      motorID: 57
+      motorInverted: CounterClockwise_Positive
+      supplyCurrentLimitEnable: true
+      supplyCurrentLimit: 100
+      motorGains:
+        KP: 0.05
+        KI: 0.01
+        KD: 0.0
+        KV: 0.122
+        KS: 0.0
+
+    shooterDown:
+      motorID: 58
+      supplyCurrentLimitEnable: true
+      supplyCurrentLimit: 100

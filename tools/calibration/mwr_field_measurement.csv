@@ -1,0 +1,9 @@
+location,vertical_distance_to_shooter_m,horizontal_distance_to_shooter_m,hypotenuse_m,measured_vertical_distance_to_shooter_m,measured_horizontal_distance_to_shooter_m,measured_laser_hypotenuse_m,desired_turret_aim_angle_rad,robot_heading_rad,limelight_climb_x_m,limelight_climb_y_m,limelight_shooter_x_m,limelight_shooter_y_m,localization_error_x_m,localization_error_y_m,limelight_climb_exposure,limelight_climb_black_level,limelight_climb_sensor_gain,limelight_shooter_exposure,limelight_shooter_black_level,limelight_shooter_sensor_gain
+BLUE_HUB_FRONT,-1.13,0.0,1.13,-1.304,0.0,1.308,1.656,-1.622,2.669,3.977,2.721,3.944,-0.051,0.034,
+BLUE_RIGHT_TRENCH,-0.38413,-3.54605,3.477,-0.981,-3.543,3.198,-0.379,1.533,3.047,0.491,2.855,0.633,0.239,-0.117,
+BLUE_TOWER,-2.54587,-0.28395,2.562,-2.447,-0.594,2.486,-1.399,1.564,1.562,3.526,1.525,3.737,0.029,-0.231,
+BLUE_LEFT_TRENCH,-0.38413,3.54605,3.477,-0.649,3.480,3.141,0.373,-1.581,3.310,7.484,3.418,7.527,-0.113,-0.036,
+RED_HUB_FRONT,1.13,0.0,1.13,1.128,0.0,1.129,1.665,1.551,13.667,4.144,13.616,4.218,0.051,-0.073,
+RED_RIGHT_TRENCH,0.38413,3.54605,3.477,0.874,3.540,3.101,-0.297,-1.658,13.471,7.833,13.742,7.349,-0.272,0.464,
+RED_TOWER,2.54587,0.28395,2.562,2.484,0.605,2.586,-1.313,-1.648,15.068,4.612,15.088,4.411,-0.034,0.313,
+RED_LEFT_TRENCH,0.38413,-3.54605,3.477,0.798,-3.497,3.145,0.432,1.455,13.386,0.479,13.082,0.492,0.351,-0.043,
